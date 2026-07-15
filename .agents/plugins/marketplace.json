@@ -1,0 +1,21 @@
+{
+  "name": "37signals",
+  "interface": {
+    "displayName": "37signals"
+  },
+  "plugins": [
+    {
+      "name": "basecamp",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/basecamp/basecamp-cli.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

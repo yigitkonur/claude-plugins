@@ -10,6 +10,17 @@ claude plugin marketplace add basecamp/claude-plugins
 claude plugin install <plugin-name>
 ```
 
+## Codex
+
+Install the 37signals marketplace and native Basecamp plugin:
+
+```bash
+codex plugin marketplace add basecamp/claude-plugins
+codex plugin add basecamp@37signals
+```
+
+Start a new Codex thread after installation so the Basecamp skills and hooks are picked up.
+
 ## Available plugins
 
 | Plugin | Description |
